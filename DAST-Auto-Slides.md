@@ -15,3 +15,11 @@ in CI/CD
 Out of band/ Scheduled scans
 
 Immediate feedback 
+
+
+**Self service**
+
+QA/Functional Automation Team can manage 
+
+Security Champions to tune
+
