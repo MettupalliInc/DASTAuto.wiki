@@ -1,4 +1,14 @@
-DAST in the past: 
+What is DAST 
+
+Why DAST 
+
+
+
+Traditional DAST : 
+
+ security consultant does the scans
+
+Drawbacks : 
 
 Bad boverage : crawlers don't work
 
@@ -8,7 +18,7 @@ DAST in DevOps:
 
 Self service
 
-coverage
+Coverage : Functional automation as a feed
 
 in CI/CD : Shifting Security Left
 
@@ -22,4 +32,13 @@ Immediate feedback
 QA/Functional Automation Team can manage 
 
 Security Champions to tune
+
+
+**Coverage **
+
+The more the automation the more the coverage
+
+
+Best practices:
+
 
