@@ -41,4 +41,6 @@ The more the automation the more the coverage
 
 Best practices:
 
+incremental or baseline scans
+
 
