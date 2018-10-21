@@ -10,7 +10,7 @@ Self service
 
 coverage
 
-in CI/CD 
+in CI/CD : Shifting Security Left
 
 Out of band/ Scheduled scans
 
